@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia Luxury Travel",
+  "description": "Bespoke luxury travel experiences and curated private journeys crafted for exceptional travelers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
